@@ -1,3 +1,3 @@
 
-VSE PIDORIsiki i eblanchiki =======
+rrrVSE PIDORIsiki i eblanchiki =======
 VSE Horoshie naverno ne tochno
